@@ -1,10 +1,13 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.convertToBase64 = convertToBase64;
 exports.getPathData = getPathData;
 exports.waitModelReady = waitModelReady;
-const axios_1 = require("axios");
-const axios_retry_1 = require("axios-retry");
+const axios_1 = __importDefault(require("axios"));
+const axios_retry_1 = __importDefault(require("axios-retry"));
 function convertToBase64(tree) {
     return Buffer.from(JSON.stringify(tree)).toString("base64");
 }

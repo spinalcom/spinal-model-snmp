@@ -1,3 +1,4 @@
+/// <reference types="node" preserve="true" />
 import { Buffer } from 'buffer';
 import { SpinalNode } from 'spinal-model-graph';
 export declare const SNMP_ORGAN_TYPE = "SNMP_ORGAN_TYPE";
